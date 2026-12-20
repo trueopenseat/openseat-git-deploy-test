@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "script-bash v1"
+echo "script-bash v2"

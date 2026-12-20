@@ -5,4 +5,4 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"app": "fastapi-app", "version": "v1"}
+    return {"app": "fastapi-app", "version": "v2"}
